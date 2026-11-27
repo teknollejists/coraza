@@ -4,8 +4,8 @@
 package experimental
 
 import (
-	"github.com/corazawaf/coraza/v3"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 // wafConfigWithRuleObserver is the private capability interface

@@ -15,11 +15,11 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/bodyprocessors"
-	"github.com/corazawaf/coraza/v3/internal/collections"
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
-	"github.com/corazawaf/coraza/v3/internal/environment"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/bodyprocessors"
+	"github.com/teknollejists/coraza/v3/internal/collections"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
+	"github.com/teknollejists/coraza/v3/internal/environment"
 )
 
 func multipartProcessor(t *testing.T) plugintypes.BodyProcessor {

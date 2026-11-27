@@ -32,10 +32,10 @@ import (
 
 	coreruleset "github.com/corazawaf/coraza-coreruleset/v4"
 	crstests "github.com/corazawaf/coraza-coreruleset/v4/tests"
-	"github.com/corazawaf/coraza/v3"
-	"github.com/corazawaf/coraza/v3/experimental"
-	txhttp "github.com/corazawaf/coraza/v3/http"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3"
+	"github.com/teknollejists/coraza/v3/experimental"
+	txhttp "github.com/teknollejists/coraza/v3/http"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 func BenchmarkCRSCompilation(b *testing.B) {

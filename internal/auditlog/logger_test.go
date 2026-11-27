@@ -9,7 +9,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
 )
 
 func TestDefaultWriters(t *testing.T) {

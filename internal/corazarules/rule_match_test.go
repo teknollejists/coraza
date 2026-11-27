@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/internal/variables"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/internal/variables"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 func TestErrorLogMessagesSizesNoExtraRuleDetails(t *testing.T) {

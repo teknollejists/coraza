@@ -12,8 +12,8 @@ import (
 
 	"github.com/tidwall/gjson"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/collections"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/collections"
 )
 
 type jsonBodyProcessor struct{}

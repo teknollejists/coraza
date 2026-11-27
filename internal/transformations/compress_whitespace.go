@@ -6,7 +6,7 @@ package transformations
 import (
 	"unicode/utf8"
 
-	"github.com/corazawaf/coraza/v3/internal/strings"
+	"github.com/teknollejists/coraza/v3/internal/strings"
 )
 
 func compressWhitespace(value string) (string, bool, error) {

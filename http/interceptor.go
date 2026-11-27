@@ -13,7 +13,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 // hijackerTracker wraps an http.Hijacker and tracks whether Hijack has been called.

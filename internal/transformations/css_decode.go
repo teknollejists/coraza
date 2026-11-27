@@ -7,7 +7,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	utils "github.com/corazawaf/coraza/v3/internal/strings"
+	utils "github.com/teknollejists/coraza/v3/internal/strings"
 )
 
 func cssDecode(data string) (string, bool, error) {

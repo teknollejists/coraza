@@ -11,8 +11,8 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
 )
 
 func TestMinMatchLength(t *testing.T) {

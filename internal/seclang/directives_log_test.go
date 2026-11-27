@@ -14,10 +14,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/internal/auditlog"
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
-	utils "github.com/corazawaf/coraza/v3/internal/strings"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/internal/auditlog"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
+	utils "github.com/teknollejists/coraza/v3/internal/strings"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 func TestSecAuditLogDirectivesConcurrent(t *testing.T) {

@@ -10,13 +10,13 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/corazawaf/coraza/v3/debuglog"
-	"github.com/corazawaf/coraza/v3/experimental/plugins/macro"
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/corazarules"
-	utils "github.com/corazawaf/coraza/v3/internal/strings"
-	"github.com/corazawaf/coraza/v3/types"
-	"github.com/corazawaf/coraza/v3/types/variables"
+	"github.com/teknollejists/coraza/v3/debuglog"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/macro"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/corazarules"
+	utils "github.com/teknollejists/coraza/v3/internal/strings"
+	"github.com/teknollejists/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/types/variables"
 )
 
 // ruleActionParams is used as a wrapper to store the action name

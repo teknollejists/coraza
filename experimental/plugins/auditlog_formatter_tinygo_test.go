@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/corazawaf/coraza/v3"
-	"github.com/corazawaf/coraza/v3/experimental/plugins"
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3"
+	"github.com/teknollejists/coraza/v3/experimental/plugins"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
 )
 
 type testFormatter struct{}

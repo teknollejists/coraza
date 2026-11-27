@@ -25,9 +25,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	utils "github.com/corazawaf/coraza/v3/internal/strings"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	utils "github.com/teknollejists/coraza/v3/internal/strings"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 // logEscaper neutralizes CR/LF sequences in attacker-controlled fields

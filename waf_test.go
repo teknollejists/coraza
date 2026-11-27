@@ -8,9 +8,9 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 // wafWithRules mirrors experimental.WAFWithRules for testing without import cycle.

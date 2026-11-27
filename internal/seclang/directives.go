@@ -13,13 +13,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/corazawaf/coraza/v3/debuglog"
-	"github.com/corazawaf/coraza/v3/experimental/plugins/plugintypes"
-	"github.com/corazawaf/coraza/v3/internal/auditlog"
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
-	"github.com/corazawaf/coraza/v3/internal/environment"
-	utils "github.com/corazawaf/coraza/v3/internal/strings"
-	"github.com/corazawaf/coraza/v3/types"
+	"github.com/teknollejists/coraza/v3/debuglog"
+	"github.com/teknollejists/coraza/v3/experimental/plugins/plugintypes"
+	"github.com/teknollejists/coraza/v3/internal/auditlog"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
+	"github.com/teknollejists/coraza/v3/internal/environment"
+	utils "github.com/teknollejists/coraza/v3/internal/strings"
+	"github.com/teknollejists/coraza/v3/types"
 )
 
 // DirectiveOptions contains the parsed options for a directive. It is mutable and propagated

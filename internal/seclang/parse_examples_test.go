@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/internal/corazawaf"
-	"github.com/corazawaf/coraza/v3/internal/environment"
+	"github.com/teknollejists/coraza/v3/internal/corazawaf"
+	"github.com/teknollejists/coraza/v3/internal/environment"
 )
 
 // Every ```seclang example in directives.go must actually parse.

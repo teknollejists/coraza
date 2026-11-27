@@ -6,7 +6,7 @@ package engine
 import (
 	"strings"
 
-	"github.com/corazawaf/coraza/v3/testing/profile"
+	"github.com/teknollejists/coraza/v3/testing/profile"
 )
 
 var _ = profile.RegisterProfile(profile.Profile{

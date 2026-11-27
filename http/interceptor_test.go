@@ -24,7 +24,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/corazawaf/coraza/v3"
+	"github.com/teknollejists/coraza/v3"
 )
 
 func TestWriteHeader(t *testing.T) {

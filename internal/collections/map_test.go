@@ -18,7 +18,7 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/types/variables"
+	"github.com/teknollejists/coraza/v3/types/variables"
 )
 
 // Case Insensitive Map

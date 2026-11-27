@@ -6,7 +6,7 @@ package collections
 import (
 	"testing"
 
-	"github.com/corazawaf/coraza/v3/types/variables"
+	"github.com/teknollejists/coraza/v3/types/variables"
 )
 
 func TestSingle(t *testing.T) {
